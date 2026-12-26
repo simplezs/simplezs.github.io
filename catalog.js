@@ -12,6 +12,16 @@ window.CATALOG = [
     updated: '2026-12-26',
     featured: true,
   },
+  {
+    id: 'Gomoku',
+    name: '五子棋',
+    icon: '⚫',
+    category: '游戏',
+    desc: '15×15 标准盘，人机 4 档 AI、连珠禁手、双人、计时、悔棋、提示、复盘与棋谱。',
+    tags: ['人机 AI', '连珠禁手', '复盘', '棋谱'],
+    repo: 'Gomoku',
+    status: 'online',
+    updated: '2026-12-26',
+  },
   // 后续作品按同样格式追加：
-  // { id: 'Gomoku', name: '五子棋', icon: '⚫', category: '游戏', desc: '...', tags: [], repo: 'Gomoku', status: 'planned', updated: '' },
 ];
