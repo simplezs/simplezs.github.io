@@ -70,11 +70,12 @@ body {
   background: var(--chrome);
   color: var(--chrome-text-strong);
   border-bottom: 1px solid rgba(255, 255, 255, .06);
-  height: 60px;
-  padding: 0 clamp(16px, 4vw, 48px);
+  padding: 10px clamp(16px, 4vw, 48px);
+}
+.hero-top {
+  max-width: 1240px; margin: 0 auto;
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
 }
-.hero-top { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 10px; }
 .brand-icon {
   width: 32px; height: 32px; border-radius: var(--radius-sm);
@@ -95,17 +96,17 @@ body {
 }
 .icon-btn:hover { background: #39332e; border-color: rgba(255,255,255,.18); }
 .hero-stats {
-  position: absolute; left: clamp(16px, 4vw, 48px); bottom: -30px;
-  display: flex; gap: 6px;
+  max-width: 1240px; margin: 10px auto 0;
+  display: flex; flex-wrap: wrap; gap: 6px;
 }
 .stat {
-  font-size: 11px; color: var(--ink-soft);
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--radius-sm); padding: 4px 10px; box-shadow: var(--shadow);
+  font-size: 11px; color: var(--chrome-text);
+  background: var(--chrome-2); border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: var(--radius-sm); padding: 4px 10px;
 }
-.stat b { color: var(--ink); font-family: var(--mono); }
+.stat b { color: var(--chrome-text-strong); font-family: var(--mono); }
 
-.page { max-width: 1240px; margin: 0 auto; padding: 46px clamp(14px, 3vw, 32px) 48px; }
+.page { max-width: 1240px; margin: 0 auto; padding: 20px clamp(14px, 3vw, 32px) 48px; }
 
 .toolbar {
   display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
@@ -215,10 +216,9 @@ body {
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
 @media (max-width: 640px) {
-  .hero { height: 56px; padding: 0 14px; }
+  .hero { padding: 10px 14px; }
   .subtitle { display: none; }
-  .hero-stats { left: 14px; }
-  .page { padding: 44px 10px 28px; }
+  .page { padding: 16px 10px 28px; }
   .toolbar { flex-direction: column; align-items: stretch; }
   .input { width: 100%; min-width: 0; }
   .grid { grid-template-columns: 1fr; }
