@@ -34,5 +34,16 @@ window.CATALOG = [
     status: 'online',
     updated: '2026-12-26',
   },
+  {
+    id: 'Junqi',
+    name: '军棋',
+    icon: '🚩',
+    category: '游戏',
+    desc: '5×12 标准陆战棋，布阵暗战与翻棋双模式，25 子编制、自动裁判、4 档人机 AI 与战斗日志。',
+    tags: ['布阵暗战', '翻棋', '自动裁判', '人机 AI'],
+    repo: 'Junqi',
+    status: 'online',
+    updated: '2026-12-26',
+  },
   // 后续作品按同样格式追加：
 ];
