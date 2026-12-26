@@ -23,5 +23,16 @@ window.CATALOG = [
     status: 'online',
     updated: '2026-12-26',
   },
+  {
+    id: 'ChineseChess',
+    name: '中国象棋',
+    icon: '♟️',
+    category: '游戏',
+    desc: '9×10 标准棋盘，完整走法规则、4 档人机 AI、开局库、中文纵线记谱、复盘与棋谱。',
+    tags: ['人机 AI', '中文记谱', '开局库', '复盘'],
+    repo: 'ChineseChess',
+    status: 'online',
+    updated: '2026-12-26',
+  },
   // 后续作品按同样格式追加：
 ];
