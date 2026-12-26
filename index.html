@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f9f3e8" />
+  <title>simplezs 的小应用与游戏</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <span class="brand-icon">🧰</span>
+          <div>
+            <h1>simplezs 的小应用与游戏</h1>
+            <p class="subtitle">本地可运行 · 一键发布到 GitHub Pages · 纯前端零依赖</p>
+          </div>
+        </div>
+        <button id="themeToggle" class="icon-btn" type="button" title="切换深色/浅色模式" aria-label="切换主题">🌙</button>
+      </div>
+      <div class="hero-stats">
+        <span id="statTotal" class="stat">0 个作品</span>
+        <span id="statOnline" class="stat">0 个已上线</span>
+        <span id="statMode" class="stat">本地预览</span>
+      </div>
+    </header>
+
+    <section class="toolbar">
+      <div class="filters" id="filters" role="group" aria-label="分类筛选"></div>
+      <input id="searchInput" class="input" type="search" placeholder="搜索名称、简介或标签…" aria-label="搜索应用" />
+    </section>
+
+    <main id="grid" class="grid"></main>
+
+    <footer class="footer">
+      <p>数据仅保存在你的浏览器本地 · 每个作品独立仓库，可单独开发与发布</p>
+      <p class="footer-links">
+        <a href="https://github.com/simplezs" target="_blank" rel="noopener">GitHub 主页 ↗</a>
+        <span>·</span>
+        <span>本地运行：<code>python -m http.server</code></span>
+      </p>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="catalog.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
